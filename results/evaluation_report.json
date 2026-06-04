@@ -1,0 +1,314 @@
+{
+  "Ridge": {
+    "name": "Ridge",
+    "metrics": {
+      "mse": 0.5554717154831718,
+      "rmse": 0.7452997487475571,
+      "mae": 0.4987272392828832,
+      "r2": 0.5761081275337108,
+      "n_features": 44,
+      "n_nonzero": 44,
+      "n_zero": 0,
+      "sparsity_pct": 0.0
+    },
+    "top_features": [
+      {
+        "rank": 1,
+        "name": "AveOccup^2",
+        "coefficient": 0.7113438789678583,
+        "abs_coefficient": 0.7113438789678583
+      },
+      {
+        "rank": 2,
+        "name": "MedInc Longitude",
+        "coefficient": -0.6275000294893125,
+        "abs_coefficient": 0.6275000294893125
+      },
+      {
+        "rank": 3,
+        "name": "Population AveOccup",
+        "coefficient": 0.6058269067680246,
+        "abs_coefficient": 0.6058269067680246
+      },
+      {
+        "rank": 4,
+        "name": "MedInc",
+        "coefficient": 0.547884706068669,
+        "abs_coefficient": 0.547884706068669
+      },
+      {
+        "rank": 5,
+        "name": "AveBedrms Population",
+        "coefficient": 0.5184297443398207,
+        "abs_coefficient": 0.5184297443398207
+      },
+      {
+        "rank": 6,
+        "name": "Latitude",
+        "coefficient": -0.48856064611920086,
+        "abs_coefficient": 0.48856064611920086
+      },
+      {
+        "rank": 7,
+        "name": "Longitude",
+        "coefficient": -0.47684939111523694,
+        "abs_coefficient": 0.47684939111523694
+      },
+      {
+        "rank": 8,
+        "name": "AveOccup",
+        "coefficient": -0.4697058278857386,
+        "abs_coefficient": 0.4697058278857386
+      },
+      {
+        "rank": 9,
+        "name": "HouseAge AveOccup",
+        "coefficient": -0.45677506101113485,
+        "abs_coefficient": 0.45677506101113485
+      },
+      {
+        "rank": 10,
+        "name": "AveOccup Longitude",
+        "coefficient": 0.43084130686113475,
+        "abs_coefficient": 0.43084130686113475
+      },
+      {
+        "rank": 11,
+        "name": "MedInc^2",
+        "coefficient": -0.43066829075264546,
+        "abs_coefficient": 0.43066829075264546
+      },
+      {
+        "rank": 12,
+        "name": "Population",
+        "coefficient": -0.40714296753542367,
+        "abs_coefficient": 0.40714296753542367
+      },
+      {
+        "rank": 13,
+        "name": "MedInc AveRooms",
+        "coefficient": 0.3954998532151819,
+        "abs_coefficient": 0.3954998532151819
+      },
+      {
+        "rank": 14,
+        "name": "Longitude^2",
+        "coefficient": 0.38522369273870083,
+        "abs_coefficient": 0.38522369273870083
+      },
+      {
+        "rank": 15,
+        "name": "HouseAge Latitude",
+        "coefficient": -0.35705937649208375,
+        "abs_coefficient": 0.35705937649208375
+      }
+    ],
+    "residual_stats": {
+      "mean": 0.00683067248546361,
+      "std": 0.7452684465322332,
+      "median": -0.09985508220004302,
+      "max_abs": 18.1883068437238,
+      "q25": -0.4247905856407306,
+      "q75": 0.2979879076014538
+    },
+    "train_time": 0.32998108863830566
+  },
+  "LASSO": {
+    "name": "LASSO",
+    "metrics": {
+      "mse": 0.5706327297891371,
+      "rmse": 0.7554023628432315,
+      "mae": 0.5477018071540084,
+      "r2": 0.5645384461916938,
+      "n_features": 44,
+      "n_nonzero": 10,
+      "n_zero": 34,
+      "sparsity_pct": 77.27272727272727
+    },
+    "top_features": [
+      {
+        "rank": 1,
+        "name": "MedInc Longitude",
+        "coefficient": -0.5105626445476259,
+        "abs_coefficient": 0.5105626445476259
+      },
+      {
+        "rank": 2,
+        "name": "Longitude",
+        "coefficient": -0.36885915882148984,
+        "abs_coefficient": 0.36885915882148984
+      },
+      {
+        "rank": 3,
+        "name": "Latitude^2",
+        "coefficient": -0.31504585874789093,
+        "abs_coefficient": 0.31504585874789093
+      },
+      {
+        "rank": 4,
+        "name": "Latitude",
+        "coefficient": -0.23233623639837114,
+        "abs_coefficient": 0.23233623639837114
+      },
+      {
+        "rank": 5,
+        "name": "MedInc HouseAge",
+        "coefficient": 0.18595638702846695,
+        "abs_coefficient": 0.18595638702846695
+      },
+      {
+        "rank": 6,
+        "name": "MedInc AveBedrms",
+        "coefficient": 0.12344748253496847,
+        "abs_coefficient": 0.12344748253496847
+      },
+      {
+        "rank": 7,
+        "name": "Longitude^2",
+        "coefficient": 0.1227821164053714,
+        "abs_coefficient": 0.1227821164053714
+      },
+      {
+        "rank": 8,
+        "name": "AveRooms Latitude",
+        "coefficient": -0.0429746262693085,
+        "abs_coefficient": 0.0429746262693085
+      },
+      {
+        "rank": 9,
+        "name": "HouseAge^2",
+        "coefficient": 0.017319672107076772,
+        "abs_coefficient": 0.017319672107076772
+      },
+      {
+        "rank": 10,
+        "name": "AveOccup",
+        "coefficient": -0.004667890403571879,
+        "abs_coefficient": 0.004667890403571879
+      }
+    ],
+    "residual_stats": {
+      "mean": 0.00025466263654381533,
+      "std": 0.7554023199170616,
+      "median": -0.1530324597203938,
+      "max_abs": 5.594378506336458,
+      "q25": -0.4796678209759989,
+      "q75": 0.30241443628079745
+    },
+    "train_time": 8.58146619796753
+  },
+  "APG-DST": {
+    "name": "APG-DST",
+    "metrics": {
+      "mse": 0.5177876328477301,
+      "rmse": 0.7195746193743426,
+      "mae": 0.4992201149554281,
+      "r2": 0.6048656248198092,
+      "n_features": 44,
+      "n_nonzero": 24,
+      "n_zero": 20,
+      "sparsity_pct": 45.45454545454545
+    },
+    "top_features": [
+      {
+        "rank": 1,
+        "name": "AveOccup",
+        "coefficient": -1.4100162289090665,
+        "abs_coefficient": 1.4100162289090665
+      },
+      {
+        "rank": 2,
+        "name": "AveOccup^2",
+        "coefficient": 1.0374264442589407,
+        "abs_coefficient": 1.0374264442589407
+      },
+      {
+        "rank": 3,
+        "name": "Longitude",
+        "coefficient": -0.790705865400733,
+        "abs_coefficient": 0.790705865400733
+      },
+      {
+        "rank": 4,
+        "name": "Latitude",
+        "coefficient": -0.7872967010685009,
+        "abs_coefficient": 0.7872967010685009
+      },
+      {
+        "rank": 5,
+        "name": "MedInc Longitude",
+        "coefficient": -0.7628655598049084,
+        "abs_coefficient": 0.7628655598049084
+      },
+      {
+        "rank": 6,
+        "name": "AveBedrms Population",
+        "coefficient": 0.6602925360033682,
+        "abs_coefficient": 0.6602925360033682
+      },
+      {
+        "rank": 7,
+        "name": "HouseAge AveBedrms",
+        "coefficient": 0.5210378352652695,
+        "abs_coefficient": 0.5210378352652695
+      },
+      {
+        "rank": 8,
+        "name": "Population Longitude",
+        "coefficient": 0.4864067090872957,
+        "abs_coefficient": 0.4864067090872957
+      },
+      {
+        "rank": 9,
+        "name": "AveRooms Population",
+        "coefficient": -0.4709685076129327,
+        "abs_coefficient": 0.4709685076129327
+      },
+      {
+        "rank": 10,
+        "name": "HouseAge AveRooms",
+        "coefficient": -0.46786105007485046,
+        "abs_coefficient": 0.46786105007485046
+      },
+      {
+        "rank": 11,
+        "name": "HouseAge Latitude",
+        "coefficient": -0.4403634166592457,
+        "abs_coefficient": 0.4403634166592457
+      },
+      {
+        "rank": 12,
+        "name": "MedInc HouseAge",
+        "coefficient": 0.4138135476556068,
+        "abs_coefficient": 0.4138135476556068
+      },
+      {
+        "rank": 13,
+        "name": "MedInc^2",
+        "coefficient": -0.40368785297371446,
+        "abs_coefficient": 0.40368785297371446
+      },
+      {
+        "rank": 14,
+        "name": "AveRooms AveOccup",
+        "coefficient": 0.37522366148054426,
+        "abs_coefficient": 0.37522366148054426
+      },
+      {
+        "rank": 15,
+        "name": "MedInc Population",
+        "coefficient": 0.3463248552013576,
+        "abs_coefficient": 0.3463248552013576
+      }
+    ],
+    "residual_stats": {
+      "mean": 0.006980026434718024,
+      "std": 0.7195407647094783,
+      "median": -0.10065023135772289,
+      "max_abs": 11.42586894867934,
+      "q25": -0.4222754712085094,
+      "q75": 0.304501962854009
+    },
+    "train_time": 55.169596672058105
+  }
+}
